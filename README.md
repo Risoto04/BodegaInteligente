@@ -2,6 +2,8 @@
 
 Proyecto IoT de bodega inteligente con backend Java Vert.x, MQTT, SQLite y firmware para dos ESP32: un sensor DHT11 y un actuador con rele.
 
+Desarrollado por Hugo Ruiz Risoto e Ismael Suárez Pérez
+
 ## Arquitectura
 
 ```text
